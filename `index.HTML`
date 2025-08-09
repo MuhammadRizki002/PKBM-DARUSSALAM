@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PKBM Darussalam</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f9f9f9; }
+        header { background: #006699; color: white; padding: 1rem 2rem; text-align: center; }
+        nav { display: flex; justify-content: center; background: #004466; }
+        nav a { color: white; padding: 1rem; text-decoration: none; }
+        nav a:hover { background: #003355; }
+        section { padding: 2rem; max-width: 1000px; margin: auto; }
+        h2 { color: #004466; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+        .gallery img { width: 100%; border-radius: 10px; }
+        form { background: white; padding: 1.5rem; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        input, textarea, button { width: 100%; padding: 0.7rem; margin: 0.5rem 0; border: 1px solid #ccc; border-radius: 5px; }
+        button { background: #006699; color: white; cursor: pointer; border: none; }
+        button:hover { background: #004466; }
+        footer { background: #004466; color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>PKBM Darussalam</h1>
+        <p>Pusat Kegiatan Belajar Masyarakat yang Modern dan Berkualitas</p>
+    </header>
+    <nav>
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#register">Pendaftaran</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+
+    <section id="home">
+        <h2>Selamat Datang di PKBM Darussalam</h2>
+        <p>Kami berkomitmen untuk menyediakan pendidikan berkualitas bagi semua kalangan. Mari bergabung dan raih masa depan cerah bersama kami.</p>
+    </section>
+
+    <section id="about">
+        <h2>Tentang Kami</h2>
+        <p>PKBM Darussalam adalah lembaga pendidikan non-formal yang menyediakan berbagai program pembelajaran untuk meningkatkan pengetahuan dan keterampilan masyarakat.</p>
+        <ul>
+            <li><b>Visi:</b> Mencerdaskan kehidupan bangsa melalui pendidikan non-formal yang berkualitas.</li>
+            <li><b>Misi:</b> Menyediakan akses pendidikan untuk semua kalangan tanpa diskriminasi.</li>
+        </ul>
+    </section>
+
+    <section id="gallery">
+        <h2>Galeri Kegiatan</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/300x200" alt="Kegiatan 1">
+            <img src="https://via.placeholder.com/300x200" alt="Kegiatan 2">
+            <img src="https://via.placeholder.com/300x200" alt="Kegiatan 3">
+        </div>
+    </section>
+
+    <section id="register">
+        <h2>Pendaftaran Online</h2>
+        <form id="formPendaftaran">
+            <input type="text" name="nama" placeholder="Nama Lengkap" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="telepon" placeholder="No. Telepon" required>
+            <textarea name="alamat" placeholder="Alamat" required></textarea>
+            <button type="submit">Daftar Sekarang</button>
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Kontak Kami</h2>
+        <p>📍 Alamat: Jl. Pendidikan No. 123, Kota Anda</p>
+        <p>📞 Telepon: 0812-3456-7890</p>
+        <p>📧 Email: info@pkbmdarussalam.sch.id</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 PKBM Darussalam. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <script>
+        document.getElementById('formPendaftaran').addEventListener('submit', function(e) {
+            e.preventDefault();
+            let nama = this.nama.value;
+            let email = this.email.value;
+            let telepon = this.telepon.value;
+            let alamat = this.alamat.value;
+            let pesan = `Halo, saya ingin mendaftar.\nNama: ${nama}\nEmail: ${email}\nTelepon: ${telepon}\nAlamat: ${alamat}`;
+            window.open(`https://wa.me/6281234567890?text=${encodeURIComponent(pesan)}`);
+        });
+    </script>
+</body>
+</html>
